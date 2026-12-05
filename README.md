@@ -1,3 +1,5 @@
+# advent-of-code-2026
+
 This is my repository for the 2026 Advent of Code.  This year I'm doing it again
 in MMIX which is a nice and fun language to code in, however it is not really
 fast enough to build two full programs each day.  Combining this with my minimal
