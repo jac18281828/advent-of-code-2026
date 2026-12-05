@@ -18,7 +18,7 @@ f       IS    $9
 
         LOC     Data_Segment
         GREG    @
-Name    BYTE    "day-01/sample.txt",0
+Name    BYTE    "day-01/input.txt",0
 Buffer  BYTE    0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
         BYTE    0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 Args	OCTA	0,0

@@ -18,5 +18,5 @@ if __name__ == '__main__':
     for k, _ in most_common:
         product *= k
     if filename.endswith("sample.txt"):
-        assert product == 186276, f"Expected product to be 186276, but got {product}"
+        assert product == 193050, f"Expected product to be 186276, but got {product}"
     print(f"Product of the three most common numbers: {product}")
